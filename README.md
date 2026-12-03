@@ -144,12 +144,11 @@ endmodule
 
 ### Simulation Waveforms
 
-//Attach the simulatation waveform here
+<img width="1917" height="1022" alt="EXP10 - Output Waveform" src="https://github.com/user-attachments/assets/d5b134fd-f658-4c4d-ad2f-219f47517e5e" />
+
 
 
 ## Results
 Successfully designed the 3 bit LFSR using Verilog HDL.
 Simulated the design using Synopsys VCS and verified the output.
 Observed correct addition functionality for all test cases.
-
-
